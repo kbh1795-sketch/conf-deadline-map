@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T03:10:28.530370+00:00",
+ "updated": "2026-11-29T01:55:52.070186+00:00",
  "categories": {
   "AI": "AI / ML / Vision / NLP",
   "RO": "Robotics",
@@ -453,7 +453,7 @@
    "deadlines": [
     {
      "deadline": "2026-12-05T11:59:00+00:00",
-     "abstract": "2026-11-28T11:59:00+00:00",
+     "abstract": null,
      "comment": "December Cycle"
     },
     {
@@ -483,7 +483,7 @@
    "deadlines": [
     {
      "deadline": "2026-12-05T11:59:00+00:00",
-     "abstract": "2026-11-28T11:59:00+00:00",
+     "abstract": null,
      "comment": "Winter cycle"
     },
     {
@@ -562,7 +562,7 @@
    "deadlines": [
     {
      "deadline": "2026-12-05T11:59:59+00:00",
-     "abstract": "2026-11-28T11:59:59+00:00",
+     "abstract": null,
      "comment": "Acceptance is conditional on shepherding. March 6 is date-only; clock and time zone are repository defaults."
     }
    ]
@@ -698,7 +698,7 @@
     "core": "A*"
    },
    "link": "https://2027.sigmod.org/",
-   "date": "June 13-19, 2027",
+   "date": "June 13-18, 2027",
    "place": "Huntington Beach, California, USA",
    "loc": [
     33.6783336,
@@ -2031,6 +2031,30 @@
      "deadline": "2027-02-05T11:59:59+00:00",
      "abstract": null,
      "comment": "Paper submission deadline"
+    }
+   ]
+  },
+  {
+   "title": "CCC",
+   "year": 2027,
+   "description": "Computational Complexity Conference",
+   "sub": "CT",
+   "rank": {
+    "ccf": "B"
+   },
+   "link": "https://computationalcomplexity.org/Archive/2027/cfp.html",
+   "date": "July 19-22, 2027",
+   "place": "Seattle, Washington, USA",
+   "loc": [
+    47.6038321,
+    -122.330062
+   ],
+   "timezone": "AoE",
+   "deadlines": [
+    {
+     "deadline": "2027-02-06T11:59:59+00:00",
+     "abstract": null,
+     "comment": null
     }
    ]
   },
