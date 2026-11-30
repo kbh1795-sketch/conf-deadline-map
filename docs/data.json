@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T01:55:52.070186+00:00",
+ "updated": "2026-11-30T02:33:37.507598+00:00",
  "categories": {
   "AI": "AI / ML / Vision / NLP",
   "RO": "Robotics",
@@ -2292,6 +2292,31 @@
    "loc": [
     51.8425749,
     5.8389606
+   ],
+   "timezone": "AoE",
+   "deadlines": [
+    {
+     "deadline": "2027-02-23T11:59:59+00:00",
+     "abstract": "2027-02-16T11:59:59+00:00",
+     "comment": null
+    }
+   ]
+  },
+  {
+   "title": "SAT",
+   "year": 2027,
+   "description": "International Conference on Theory and Applications of Satisfiability Testing",
+   "sub": "CT",
+   "rank": {
+    "ccf": "B",
+    "core": "A"
+   },
+   "link": "https://satisfiability.org/SAT27/",
+   "date": "July 5-9, 2027",
+   "place": "Barcelona, Spain",
+   "loc": [
+    41.3825802,
+    2.177073
    ],
    "timezone": "AoE",
    "deadlines": [
