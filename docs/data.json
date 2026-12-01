@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T02:33:37.507598+00:00",
+ "updated": "2026-12-01T09:47:29.322964+00:00",
  "categories": {
   "AI": "AI / ML / Vision / NLP",
   "RO": "Robotics",
@@ -14,31 +14,6 @@
   "MX": "Interdisciplinary"
  },
  "conferences": [
-  {
-   "title": "SECON",
-   "year": 2027,
-   "description": "IEEE International Conference on Sensing, Communication, and Networking",
-   "sub": "NW",
-   "rank": {
-    "ccf": "B",
-    "core": "B"
-   },
-   "link": "https://secon2027.ieee-secon.org/",
-   "date": "May 5-7, 2027",
-   "place": "Lisbon, Portugal",
-   "loc": [
-    38.7077507,
-    -9.1365919
-   ],
-   "timezone": "UTC-5",
-   "deadlines": [
-    {
-     "deadline": "2026-12-01T04:59:59+00:00",
-     "abstract": null,
-     "comment": "Acceptance results: February 15 (date-only; AoE end-of-day default converted to UTC-5)."
-    }
-   ]
-  },
   {
    "title": "CSCWD",
    "year": 2027,
@@ -957,6 +932,31 @@
     {
      "deadline": "2026-12-21T23:59:59+00:00",
      "abstract": "2026-12-14T23:59:59+00:00",
+     "comment": null
+    }
+   ]
+  },
+  {
+   "title": "SECON",
+   "year": 2027,
+   "description": "IEEE International Conference on Sensing, Communication, and Networking",
+   "sub": "NW",
+   "rank": {
+    "ccf": "B",
+    "core": "B"
+   },
+   "link": "https://secon2027.ieee-secon.org/",
+   "date": "May 5-7, 2027",
+   "place": "Lisbon, Portugal",
+   "loc": [
+    38.7077507,
+    -9.1365919
+   ],
+   "timezone": "AoE",
+   "deadlines": [
+    {
+     "deadline": "2026-12-23T11:59:59+00:00",
+     "abstract": null,
      "comment": null
     }
    ]
