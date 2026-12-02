@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T09:47:29.322964+00:00",
+ "updated": "2026-12-02T16:39:14.173034+00:00",
  "categories": {
   "AI": "AI / ML / Vision / NLP",
   "RO": "Robotics",
@@ -14,275 +14,6 @@
   "MX": "Interdisciplinary"
  },
  "conferences": [
-  {
-   "title": "CSCWD",
-   "year": 2027,
-   "description": "International Conference on Computer Supported Cooperative Work in Design",
-   "sub": "HI",
-   "rank": {
-    "ccf": "C",
-    "core": "C"
-   },
-   "link": "https://cscwd2027.dailyeliteevents.com.au/",
-   "date": "May 26-28, 2027",
-   "place": "Brisbane, Australia",
-   "loc": [
-    -27.4689623,
-    153.0235009
-   ],
-   "timezone": "AoE",
-   "deadlines": [
-    {
-     "deadline": "2026-12-01T11:59:59+00:00",
-     "abstract": null,
-     "comment": "Paper submission due (extended)"
-    }
-   ]
-  },
-  {
-   "title": "ACISP",
-   "year": 2027,
-   "description": "Australasia Conference on Information Security and Privacy",
-   "sub": "SC",
-   "rank": {
-    "ccf": "C"
-   },
-   "link": "https://acisp.org/",
-   "date": "July 7-10, 2027",
-   "place": "Melbourne, Australia",
-   "loc": [
-    -37.8142454,
-    144.9631732
-   ],
-   "timezone": "AoE",
-   "deadlines": [
-    {
-     "deadline": "2026-12-01T11:59:59+00:00",
-     "abstract": null,
-     "comment": "1st round Deadline"
-    },
-    {
-     "deadline": "2027-03-02T11:59:59+00:00",
-     "abstract": null,
-     "comment": "2nd round Deadline"
-    }
-   ]
-  },
-  {
-   "title": "BlockSys",
-   "year": 2027,
-   "description": "International Conference on Blockchain, Artificial Intelligence, and Trustworthy Systems",
-   "sub": "SC",
-   "rank": {
-    "ccf": "C"
-   },
-   "link": "https://blocksys.info/2027/",
-   "date": "April 9-11, 2027",
-   "place": "Foshan, China",
-   "loc": [
-    23.0239788,
-    113.1159558
-   ],
-   "timezone": "AoE",
-   "deadlines": [
-    {
-     "deadline": "2026-12-01T11:59:59+00:00",
-     "abstract": null,
-     "comment": "Round 1 Submission Deadline"
-    },
-    {
-     "deadline": "2027-02-01T11:59:59+00:00",
-     "abstract": null,
-     "comment": "Round 2 Submission Deadline"
-    }
-   ]
-  },
-  {
-   "title": "PETS",
-   "year": 2027,
-   "description": "Privacy Enhancing Technologies Symposium",
-   "sub": "SC",
-   "rank": {
-    "ccf": "C",
-    "core": "A"
-   },
-   "link": "https://petsymposium.org/cfp27.php",
-   "date": "July 19-24, 2027",
-   "place": "Delft, The Netherlands",
-   "loc": [
-    51.9994572,
-    4.3627245
-   ],
-   "timezone": "AoE",
-   "deadlines": [
-    {
-     "deadline": "2026-12-01T11:59:59+00:00",
-     "abstract": null,
-     "comment": "Issue 3 Paper Submission Deadline"
-    },
-    {
-     "deadline": "2027-03-01T11:59:59+00:00",
-     "abstract": null,
-     "comment": "Issue 4 Paper Submission Deadline"
-    }
-   ]
-  },
-  {
-   "title": "VLDB",
-   "year": 2027,
-   "description": "International Conference on Very Large Data Bases",
-   "sub": "DB",
-   "rank": {
-    "ccf": "A",
-    "core": "A*"
-   },
-   "link": "https://www.vldb.org/2027/",
-   "date": "August 23 - August 27, 2027",
-   "place": "Athens, Greece",
-   "loc": [
-    37.9755648,
-    23.7348324
-   ],
-   "timezone": "PT",
-   "deadlines": [
-    {
-     "deadline": "2026-12-02T01:00:00+00:00",
-     "abstract": null,
-     "comment": null
-    },
-    {
-     "deadline": "2027-01-02T01:00:00+00:00",
-     "abstract": "2026-12-26T01:00:00+00:00",
-     "comment": null
-    },
-    {
-     "deadline": "2027-02-02T01:00:00+00:00",
-     "abstract": "2027-01-26T01:00:00+00:00",
-     "comment": null
-    },
-    {
-     "deadline": "2027-03-02T01:00:00+00:00",
-     "abstract": "2027-02-26T01:00:00+00:00",
-     "comment": null
-    }
-   ]
-  },
-  {
-   "title": "CVC",
-   "year": 2027,
-   "description": "Computer Vision Conference",
-   "sub": "AI",
-   "rank": {},
-   "link": "https://saiconference.com/CVC",
-   "date": "April 15-16, 2027",
-   "place": "Amsterdam, Netherlands",
-   "loc": [
-    52.3730796,
-    4.8924534
-   ],
-   "timezone": "AoE",
-   "deadlines": [
-    {
-     "deadline": "2026-12-02T11:59:59+00:00",
-     "abstract": null,
-     "comment": "Round 2"
-    }
-   ]
-  },
-  {
-   "title": "IntelliSys",
-   "year": 2027,
-   "description": "Intelligent Systems Conference",
-   "sub": "AI",
-   "rank": {},
-   "link": "https://saiconference.com/IntelliSys",
-   "date": "September 2-3, 2027",
-   "place": "Amsterdam, Netherlands",
-   "loc": [
-    52.3730796,
-    4.8924534
-   ],
-   "timezone": "AoE",
-   "deadlines": [
-    {
-     "deadline": "2026-12-02T11:59:59+00:00",
-     "abstract": null,
-     "comment": "Round 2"
-    }
-   ]
-  },
-  {
-   "title": "SAI",
-   "year": 2027,
-   "description": "Computing Conference (SAI)",
-   "sub": "MX",
-   "rank": {},
-   "link": "https://saiconference.com/Computing",
-   "date": "July 8-9, 2027",
-   "place": "London, United Kingdom",
-   "loc": [
-    51.5074456,
-    -0.1277653
-   ],
-   "timezone": "AoE",
-   "deadlines": [
-    {
-     "deadline": "2026-12-02T11:59:59+00:00",
-     "abstract": null,
-     "comment": "Round 2"
-    }
-   ]
-  },
-  {
-   "title": "WoWMoM",
-   "year": 2027,
-   "description": "IEEE International Symposium on a World of Wireless, Mobile and Multimedia Networks",
-   "sub": "NW",
-   "rank": {
-    "ccf": "C",
-    "core": "B"
-   },
-   "link": "https://wowmom2027.dii.unipi.it/index.html",
-   "date": "June 21-24, 2027",
-   "place": "Irvine, California, USA",
-   "loc": [
-    33.6856969,
-    -117.825981
-   ],
-   "timezone": "AoE",
-   "deadlines": [
-    {
-     "deadline": "2026-12-02T11:59:59+00:00",
-     "abstract": null,
-     "comment": null
-    }
-   ]
-  },
-  {
-   "title": "FSE",
-   "year": 2027,
-   "description": "Fast Software Encryption",
-   "sub": "SC",
-   "rank": {
-    "ccf": "B",
-    "core": "B"
-   },
-   "link": "https://fse.iacr.org/2027/",
-   "date": "May 24-28, 2027",
-   "place": "Maastricht, Netherlands",
-   "loc": [
-    50.8512438,
-    5.6909768
-   ],
-   "timezone": "UTC-12",
-   "deadlines": [
-    {
-     "deadline": "2026-12-02T11:59:59+00:00",
-     "abstract": null,
-     "comment": "ToSC, Volume 2027, Issue 1 Submission deadline"
-    }
-   ]
-  },
   {
    "title": "EuroVis",
    "year": 2027,
@@ -584,7 +315,7 @@
    "deadlines": [
     {
      "deadline": "2026-12-08T11:59:59+00:00",
-     "abstract": "2026-12-02T11:59:59+00:00",
+     "abstract": null,
      "comment": null
     }
    ]
@@ -608,7 +339,7 @@
    "deadlines": [
     {
      "deadline": "2026-12-08T11:59:59+00:00",
-     "abstract": "2026-12-01T11:59:59+00:00",
+     "abstract": null,
      "comment": null
     }
    ]
@@ -633,7 +364,7 @@
    "deadlines": [
     {
      "deadline": "2026-12-08T22:59:59+00:00",
-     "abstract": "2026-12-01T22:59:59+00:00",
+     "abstract": null,
      "comment": null
     }
    ]
@@ -658,7 +389,7 @@
    "deadlines": [
     {
      "deadline": "2026-12-09T11:59:59+00:00",
-     "abstract": "2026-12-02T11:59:59+00:00",
+     "abstract": null,
      "comment": null
     }
    ]
@@ -789,6 +520,50 @@
    ]
   },
   {
+   "title": "CVC",
+   "year": 2027,
+   "description": "Computer Vision Conference",
+   "sub": "AI",
+   "rank": {},
+   "link": "https://saiconference.com/CVC",
+   "date": "April 15-16, 2027",
+   "place": "Amsterdam, Netherlands",
+   "loc": [
+    52.3730796,
+    4.8924534
+   ],
+   "timezone": "AoE",
+   "deadlines": [
+    {
+     "deadline": "2026-12-16T11:59:59+00:00",
+     "abstract": null,
+     "comment": "Round 2"
+    }
+   ]
+  },
+  {
+   "title": "IntelliSys",
+   "year": 2027,
+   "description": "Intelligent Systems Conference",
+   "sub": "AI",
+   "rank": {},
+   "link": "https://saiconference.com/IntelliSys",
+   "date": "September 2-3, 2027",
+   "place": "Amsterdam, Netherlands",
+   "loc": [
+    52.3730796,
+    4.8924534
+   ],
+   "timezone": "AoE",
+   "deadlines": [
+    {
+     "deadline": "2026-12-16T11:59:59+00:00",
+     "abstract": null,
+     "comment": "Round 2"
+    }
+   ]
+  },
+  {
    "title": "ETS",
    "year": 2027,
    "description": "IEEE European Test Symposium",
@@ -810,6 +585,55 @@
      "deadline": "2026-12-16T11:59:59+00:00",
      "abstract": "2026-12-09T11:59:59+00:00",
      "comment": "Regular papers; official CFP dates. Clock 23:59:59 and timezone AoE are repository defaults, not published cutoff precision."
+    }
+   ]
+  },
+  {
+   "title": "FTC",
+   "year": 2027,
+   "description": "Future Technologies Conference",
+   "sub": "MX",
+   "rank": {},
+   "link": "https://saiconference.com/FTC",
+   "date": "October 14-15, 2027",
+   "place": "Nice, France",
+   "loc": [
+    43.7009358,
+    7.2683912
+   ],
+   "timezone": "AoE",
+   "deadlines": [
+    {
+     "deadline": "2026-12-16T11:59:59+00:00",
+     "abstract": null,
+     "comment": "Round 1"
+    },
+    {
+     "deadline": "2027-01-16T11:59:59+00:00",
+     "abstract": null,
+     "comment": "Round 2"
+    }
+   ]
+  },
+  {
+   "title": "SAI",
+   "year": 2027,
+   "description": "Computing Conference (SAI)",
+   "sub": "MX",
+   "rank": {},
+   "link": "https://saiconference.com/Computing",
+   "date": "July 8-9, 2027",
+   "place": "London, United Kingdom",
+   "loc": [
+    51.5074456,
+    -0.1277653
+   ],
+   "timezone": "AoE",
+   "deadlines": [
+    {
+     "deadline": "2026-12-16T11:59:59+00:00",
+     "abstract": null,
+     "comment": "Round 2"
     }
    ]
   },
@@ -1032,6 +856,41 @@
     {
      "deadline": "2026-12-31T11:59:59+00:00",
      "abstract": null,
+     "comment": null
+    }
+   ]
+  },
+  {
+   "title": "VLDB",
+   "year": 2027,
+   "description": "International Conference on Very Large Data Bases",
+   "sub": "DB",
+   "rank": {
+    "ccf": "A",
+    "core": "A*"
+   },
+   "link": "https://www.vldb.org/2027/",
+   "date": "August 23 - August 27, 2027",
+   "place": "Athens, Greece",
+   "loc": [
+    37.9755648,
+    23.7348324
+   ],
+   "timezone": "PT",
+   "deadlines": [
+    {
+     "deadline": "2027-01-02T01:00:00+00:00",
+     "abstract": "2026-12-26T01:00:00+00:00",
+     "comment": null
+    },
+    {
+     "deadline": "2027-02-02T01:00:00+00:00",
+     "abstract": "2027-01-26T01:00:00+00:00",
+     "comment": null
+    },
+    {
+     "deadline": "2027-03-02T01:00:00+00:00",
+     "abstract": "2027-02-26T01:00:00+00:00",
      "comment": null
     }
    ]
@@ -1860,6 +1719,30 @@
    ]
   },
   {
+   "title": "BlockSys",
+   "year": 2027,
+   "description": "International Conference on Blockchain, Artificial Intelligence, and Trustworthy Systems",
+   "sub": "SC",
+   "rank": {
+    "ccf": "C"
+   },
+   "link": "https://blocksys.info/2027/",
+   "date": "April 9-11, 2027",
+   "place": "Foshan, China",
+   "loc": [
+    23.0239788,
+    113.1159558
+   ],
+   "timezone": "AoE",
+   "deadlines": [
+    {
+     "deadline": "2027-02-01T11:59:59+00:00",
+     "abstract": null,
+     "comment": "Round 2 Submission Deadline"
+    }
+   ]
+  },
+  {
    "title": "COMPSAC",
    "year": 2027,
    "description": "International Computer Software and Applications Conference",
@@ -2328,6 +2211,31 @@
    ]
   },
   {
+   "title": "MICCAI",
+   "year": 2027,
+   "description": "International Conference on Medical Image Computing and Computer Assisted Intervention",
+   "sub": "MX",
+   "rank": {
+    "ccf": "B",
+    "core": "A"
+   },
+   "link": "https://conferences.miccai.org/2027/en/",
+   "date": "September 28-30, 2027",
+   "place": "Auckland, New Zealand",
+   "loc": [
+    -36.852095,
+    174.7631803
+   ],
+   "timezone": "PT",
+   "deadlines": [
+    {
+     "deadline": "2027-02-26T07:59:59+00:00",
+     "abstract": "2027-02-12T07:59:59+00:00",
+     "comment": null
+    }
+   ]
+  },
+  {
    "title": "ICFP",
    "year": 2027,
    "description": "International Conference on Function Programming",
@@ -2403,6 +2311,31 @@
    ]
   },
   {
+   "title": "PETS",
+   "year": 2027,
+   "description": "Privacy Enhancing Technologies Symposium",
+   "sub": "SC",
+   "rank": {
+    "ccf": "C",
+    "core": "A"
+   },
+   "link": "https://petsymposium.org/cfp27.php",
+   "date": "July 19-24, 2027",
+   "place": "Delft, The Netherlands",
+   "loc": [
+    51.9994572,
+    4.3627245
+   ],
+   "timezone": "AoE",
+   "deadlines": [
+    {
+     "deadline": "2027-03-01T11:59:59+00:00",
+     "abstract": null,
+     "comment": "Issue 4 Paper Submission Deadline"
+    }
+   ]
+  },
+  {
    "title": "IROS",
    "year": 2027,
    "description": "IEEE/RSJ International Conference on Intelligent Robots and Systems",
@@ -2457,6 +2390,30 @@
    ]
   },
   {
+   "title": "ACISP",
+   "year": 2027,
+   "description": "Australasia Conference on Information Security and Privacy",
+   "sub": "SC",
+   "rank": {
+    "ccf": "C"
+   },
+   "link": "https://acisp.org/",
+   "date": "July 7-10, 2027",
+   "place": "Melbourne, Australia",
+   "loc": [
+    -37.8142454,
+    144.9631732
+   ],
+   "timezone": "AoE",
+   "deadlines": [
+    {
+     "deadline": "2027-03-02T11:59:59+00:00",
+     "abstract": null,
+     "comment": "2nd round Deadline"
+    }
+   ]
+  },
+  {
    "title": "RE",
    "year": 2027,
    "description": "IEEE International Requirements Engineering Conference",
@@ -2507,36 +2464,6 @@
    ]
   },
   {
-   "title": "APWeb-WAIM",
-   "year": 2027,
-   "description": "APWeb-WAIM joint international conference on Web and Big Data",
-   "sub": "DB",
-   "rank": {
-    "ccf": "C",
-    "core": "C"
-   },
-   "link": "https://conferences.sigappfr.org/apweb2027/",
-   "date": "August 29-31, 2027",
-   "place": "Guiyang, China / Online",
-   "loc": [
-    26.5878031,
-    106.7086936
-   ],
-   "timezone": "AoE",
-   "deadlines": [
-    {
-     "deadline": "2027-03-08T11:59:59+00:00",
-     "abstract": null,
-     "comment": null
-    },
-    {
-     "deadline": "2027-05-15T11:59:59+00:00",
-     "abstract": null,
-     "comment": null
-    }
-   ]
-  },
-  {
    "title": "ICPR",
    "year": 2027,
    "description": "International Conference on Pattern Recognition",
@@ -2579,6 +2506,36 @@
      "deadline": "2027-03-09T11:59:59+00:00",
      "abstract": "2027-03-02T11:59:59+00:00",
      "comment": "Abstract submission is a soft deadline"
+    }
+   ]
+  },
+  {
+   "title": "APWeb-WAIM",
+   "year": 2027,
+   "description": "APWeb-WAIM joint international conference on Web and Big Data",
+   "sub": "DB",
+   "rank": {
+    "ccf": "C",
+    "core": "C"
+   },
+   "link": "https://conferences.sigappfr.org/apweb2027/",
+   "date": "August 29-31, 2027",
+   "place": "Guiyang, China / Online",
+   "loc": [
+    26.5878031,
+    106.7086936
+   ],
+   "timezone": "AoE",
+   "deadlines": [
+    {
+     "deadline": "2027-03-10T11:59:59+00:00",
+     "abstract": null,
+     "comment": null
+    },
+    {
+     "deadline": "2027-05-15T11:59:59+00:00",
+     "abstract": null,
+     "comment": null
     }
    ]
   },
