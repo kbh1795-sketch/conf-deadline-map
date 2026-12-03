@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:39:14.173034+00:00",
+ "updated": "2026-12-03T20:56:35.956789+00:00",
  "categories": {
   "AI": "AI / ML / Vision / NLP",
   "RO": "Robotics",
@@ -14,106 +14,6 @@
   "MX": "Interdisciplinary"
  },
  "conferences": [
-  {
-   "title": "EuroVis",
-   "year": 2027,
-   "description": "Eurographics Conference on Visualization",
-   "sub": "CG",
-   "rank": {
-    "ccf": "B",
-    "core": "B"
-   },
-   "link": "https://eurovis27.github.io/web/",
-   "date": "May 31-June 4, 2027",
-   "place": "Stuttgart, Germany",
-   "loc": [
-    48.7784485,
-    9.1800132
-   ],
-   "timezone": "AoE",
-   "deadlines": [
-    {
-     "deadline": "2026-12-03T11:59:59+00:00",
-     "abstract": null,
-     "comment": "Full papers"
-    }
-   ]
-  },
-  {
-   "title": "SOCG",
-   "year": 2027,
-   "description": "International Symposium on Computational Geometry",
-   "sub": "CT",
-   "rank": {
-    "ccf": "B",
-    "core": "A"
-   },
-   "link": "https://cgweek27.computational-geometry.org/",
-   "date": "June 21-25, 2027",
-   "place": "Bengaluru, India",
-   "loc": [
-    12.9767936,
-    77.590082
-   ],
-   "timezone": "AoE",
-   "deadlines": [
-    {
-     "deadline": "2026-12-03T11:59:59+00:00",
-     "abstract": null,
-     "comment": "Submission registration: November 25, 2026, 23:59 AoE"
-    }
-   ]
-  },
-  {
-   "title": "DSN",
-   "year": 2027,
-   "description": "International Conference on Dependable Systems and Networks",
-   "sub": "SC",
-   "rank": {
-    "ccf": "B",
-    "core": "A"
-   },
-   "link": "https://dsn2027-berlin.github.io/",
-   "date": "June 22-25, 2027",
-   "place": "Berlin, Germany",
-   "loc": [
-    52.5173885,
-    13.3951309
-   ],
-   "timezone": "AoE",
-   "deadlines": [
-    {
-     "deadline": "2026-12-03T11:59:59+00:00",
-     "abstract": null,
-     "comment": null
-    }
-   ]
-  },
-  {
-   "title": "EuroS&P",
-   "year": 2027,
-   "description": "IEEE European Symposium on Security and Privacy",
-   "sub": "SC",
-   "rank": {
-    "ccf": "C",
-    "core": "A"
-   },
-   "link": "https://eurosp2027.ieee-security.org/",
-   "date": "July 5 - 9, 2027",
-   "place": "Madrid, Spain",
-   "loc": [
-    40.416782,
-    -3.703507
-   ],
-   "timezone": "UTC-12",
-   "deadlines": [
-    {
-     "deadline": "2026-12-03T11:59:59+00:00",
-     "abstract": null,
-     "comment": null
-    }
-   ]
-  },
   {
    "title": "CC",
    "year": 2027,
@@ -270,28 +170,6 @@
      "deadline": "2026-12-05T11:59:59+00:00",
      "abstract": null,
      "comment": "Acceptance is conditional on shepherding. March 6 is date-only; clock and time zone are repository defaults."
-    }
-   ]
-  },
-  {
-   "title": "CPAL",
-   "year": 2027,
-   "description": "The Conference on Parsimony and Learning",
-   "sub": "AI",
-   "rank": {},
-   "link": "https://cpal.cc/",
-   "date": "March 23-26, 2027",
-   "place": "Tokyo, Japan",
-   "loc": [
-    35.6768601,
-    139.7638947
-   ],
-   "timezone": "AoE",
-   "deadlines": [
-    {
-     "deadline": "2026-12-06T11:59:59+00:00",
-     "abstract": null,
-     "comment": null
     }
    ]
   },
@@ -466,6 +344,28 @@
      "deadline": "2026-12-12T11:59:59+00:00",
      "abstract": null,
      "comment": "2nd round Deadline"
+    }
+   ]
+  },
+  {
+   "title": "CPAL",
+   "year": 2027,
+   "description": "The Conference on Parsimony and Learning",
+   "sub": "AI",
+   "rank": {},
+   "link": "https://cpal.cc/",
+   "date": "March 23-26, 2027",
+   "place": "Tokyo, Japan",
+   "loc": [
+    35.6768601,
+    139.7638947
+   ],
+   "timezone": "AoE",
+   "deadlines": [
+    {
+     "deadline": "2026-12-13T11:59:59+00:00",
+     "abstract": null,
+     "comment": null
     }
    ]
   },
@@ -2631,6 +2531,31 @@
     {
      "deadline": "2027-04-01T11:59:59+00:00",
      "abstract": null,
+     "comment": null
+    }
+   ]
+  },
+  {
+   "title": "SC",
+   "year": 2027,
+   "description": "International Conference for High Performance Computing, Networking, Storage, and Analysis",
+   "sub": "DS",
+   "rank": {
+    "ccf": "A",
+    "core": "A"
+   },
+   "link": "https://sc27.supercomputing.org/",
+   "date": "November 14-19, 2027",
+   "place": "Denver, Colorado, USA",
+   "loc": [
+    39.7392364,
+    -104.984862
+   ],
+   "timezone": "AoE",
+   "deadlines": [
+    {
+     "deadline": "2027-04-02T11:59:59+00:00",
+     "abstract": "2027-03-26T11:59:59+00:00",
      "comment": null
     }
    ]
