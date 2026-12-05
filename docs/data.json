@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T10:35:32.953172+00:00",
+ "updated": "2026-12-05T02:49:24.617508+00:00",
  "categories": {
   "AI": "AI / ML / Vision / NLP",
   "RO": "Robotics",
@@ -14,31 +14,6 @@
   "MX": "Interdisciplinary"
  },
  "conferences": [
-  {
-   "title": "CC",
-   "year": 2027,
-   "description": "International Conference on Compiler Construction",
-   "sub": "SE",
-   "rank": {
-    "ccf": "B",
-    "core": "B"
-   },
-   "link": "https://conf.researchr.org/home/CC-2027",
-   "date": "March 20-21, 2027",
-   "place": "Salt Lake City, Utah, USA",
-   "loc": [
-    40.7596198,
-    -111.886797
-   ],
-   "timezone": "AoE",
-   "deadlines": [
-    {
-     "deadline": "2026-12-04T11:59:59+00:00",
-     "abstract": null,
-     "comment": "Optional abstract registration: December 1, 2026 (AoE)"
-    }
-   ]
-  },
   {
    "title": "CoNEXT",
    "year": 2027,
@@ -292,7 +267,7 @@
    "deadlines": [
     {
      "deadline": "2026-12-11T11:59:59+00:00",
-     "abstract": "2026-12-04T11:59:59+00:00",
+     "abstract": null,
      "comment": "Second Submission Cycle"
     }
    ]
@@ -1610,6 +1585,28 @@
     103.8194992
    ],
    "timezone": "UTC-12",
+   "deadlines": [
+    {
+     "deadline": "2027-02-01T11:59:59+00:00",
+     "abstract": null,
+     "comment": null
+    }
+   ]
+  },
+  {
+   "title": "CHASE",
+   "year": 2027,
+   "description": "IEEE/ACM Conference on Connected Health: Applications, Systems and Engineering Technologies",
+   "sub": "MX",
+   "rank": {},
+   "link": "https://conferences.computer.org/chase2027/",
+   "date": "Early August, 2027",
+   "place": "Chapel Hill, NC, USA",
+   "loc": [
+    35.9131542,
+    -79.05578
+   ],
+   "timezone": "AoE",
    "deadlines": [
     {
      "deadline": "2027-02-01T11:59:59+00:00",
