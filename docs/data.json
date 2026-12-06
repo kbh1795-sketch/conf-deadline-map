@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T02:49:24.617508+00:00",
+ "updated": "2026-12-06T02:10:26.827885+00:00",
  "categories": {
   "AI": "AI / ML / Vision / NLP",
   "RO": "Robotics",
@@ -14,140 +14,6 @@
   "MX": "Interdisciplinary"
  },
  "conferences": [
-  {
-   "title": "CoNEXT",
-   "year": 2027,
-   "description": "International Conference on Emerging Networking Experiments and Technologies",
-   "sub": "NW",
-   "rank": {
-    "ccf": "B",
-    "core": "A"
-   },
-   "link": "https://conferences.sigcomm.org/co-next/2027/#!/home",
-   "date": "December 6-9, 2027 (To be confirmed)",
-   "place": "Rio de Janeiro, Brazil",
-   "loc": [
-    -22.9110137,
-    -43.2093727
-   ],
-   "timezone": "AoE",
-   "deadlines": [
-    {
-     "deadline": "2026-12-05T11:59:00+00:00",
-     "abstract": null,
-     "comment": "December Cycle"
-    },
-    {
-     "deadline": "2027-06-05T11:59:59+00:00",
-     "abstract": "2027-05-29T11:59:59+00:00",
-     "comment": "June Cycle"
-    }
-   ]
-  },
-  {
-   "title": "Middleware",
-   "year": 2027,
-   "description": "International Middleware Conference",
-   "sub": "SE",
-   "rank": {
-    "ccf": "B",
-    "core": "A"
-   },
-   "link": "https://middleware-conf.github.io/2027/",
-   "date": "December 13-17, 2027",
-   "place": "Kyoto, Japan",
-   "loc": [
-    35.0115754,
-    135.7681441
-   ],
-   "timezone": "AoE",
-   "deadlines": [
-    {
-     "deadline": "2026-12-05T11:59:00+00:00",
-     "abstract": null,
-     "comment": "Winter cycle"
-    },
-    {
-     "deadline": "2027-06-05T11:59:59+00:00",
-     "abstract": "2027-05-29T11:59:59+00:00",
-     "comment": "Summer cycle"
-    }
-   ]
-  },
-  {
-   "title": "RSS",
-   "year": 2027,
-   "description": "Robotics Science and Systems",
-   "sub": "RO",
-   "rank": {
-    "core": "A*"
-   },
-   "link": "https://roboticsconference.org/",
-   "date": "July 6-11, 2027",
-   "place": "Athens, Greece",
-   "loc": [
-    37.9755648,
-    23.7348324
-   ],
-   "timezone": "AoE",
-   "deadlines": [
-    {
-     "deadline": "2026-12-05T11:59:59+00:00",
-     "abstract": null,
-     "comment": "Stage 1: initial 6-page extended abstract submission"
-    }
-   ]
-  },
-  {
-   "title": "PAKDD",
-   "year": 2027,
-   "description": "Pacific-Asia Conference on Knowledge Discovery and Data Mining",
-   "sub": "DB",
-   "rank": {
-    "ccf": "C",
-    "core": "B"
-   },
-   "link": "https://www.pakdd2027.org/",
-   "date": "June 29-July 2, 2027",
-   "place": "Wellington, New Zealand",
-   "loc": [
-    -41.2887953,
-    174.7772114
-   ],
-   "timezone": "AoE",
-   "deadlines": [
-    {
-     "deadline": "2026-12-05T11:59:59+00:00",
-     "abstract": null,
-     "comment": null
-    }
-   ]
-  },
-  {
-   "title": "MobiSys",
-   "year": 2027,
-   "description": "ACM International Conference on Mobile Systems, Applications, and Services",
-   "sub": "NW",
-   "rank": {
-    "ccf": "B",
-    "core": "A"
-   },
-   "link": "https://www.sigmobile.org/mobisys/2027/",
-   "date": "June 21-25, 2027",
-   "place": "Ho Chi Minh City, Vietnam",
-   "loc": [
-    10.7737261,
-    106.7166008
-   ],
-   "timezone": "AoE",
-   "deadlines": [
-    {
-     "deadline": "2026-12-05T11:59:59+00:00",
-     "abstract": null,
-     "comment": "Acceptance is conditional on shepherding. March 6 is date-only; clock and time zone are repository defaults."
-    }
-   ]
-  },
   {
    "title": "ICS",
    "year": 2027,
@@ -1012,6 +878,36 @@
      "deadline": "2027-01-16T11:59:59+00:00",
      "abstract": null,
      "comment": "3rd Full-paper Deadline"
+    }
+   ]
+  },
+  {
+   "title": "CCS",
+   "year": 2027,
+   "description": "ACM Conference on Computer and Communications Security",
+   "sub": "SC",
+   "rank": {
+    "ccf": "A",
+    "core": "A*"
+   },
+   "link": "https://www.sigsac.org/ccs/CCS2027/",
+   "date": "October 11-15, 2027",
+   "place": "Atlanta, USA",
+   "loc": [
+    33.7544657,
+    -84.3898151
+   ],
+   "timezone": "AoE",
+   "deadlines": [
+    {
+     "deadline": "2027-01-16T11:59:59+00:00",
+     "abstract": "2027-01-12T11:59:59+00:00",
+     "comment": "Cycle 1"
+    },
+    {
+     "deadline": "2027-04-20T11:59:59+00:00",
+     "abstract": "2027-04-13T11:59:59+00:00",
+     "comment": "Cycle 2"
     }
    ]
   },
@@ -2777,6 +2673,56 @@
      "deadline": "2027-05-16T07:59:59+00:00",
      "abstract": null,
      "comment": "Main Conference Papers DDL."
+    }
+   ]
+  },
+  {
+   "title": "CoNEXT",
+   "year": 2027,
+   "description": "International Conference on Emerging Networking Experiments and Technologies",
+   "sub": "NW",
+   "rank": {
+    "ccf": "B",
+    "core": "A"
+   },
+   "link": "https://conferences.sigcomm.org/co-next/2027/#!/home",
+   "date": "December 6-9, 2027 (To be confirmed)",
+   "place": "Rio de Janeiro, Brazil",
+   "loc": [
+    -22.9110137,
+    -43.2093727
+   ],
+   "timezone": "AoE",
+   "deadlines": [
+    {
+     "deadline": "2027-06-05T11:59:59+00:00",
+     "abstract": "2027-05-29T11:59:59+00:00",
+     "comment": "June Cycle"
+    }
+   ]
+  },
+  {
+   "title": "Middleware",
+   "year": 2027,
+   "description": "International Middleware Conference",
+   "sub": "SE",
+   "rank": {
+    "ccf": "B",
+    "core": "A"
+   },
+   "link": "https://middleware-conf.github.io/2027/",
+   "date": "December 13-17, 2027",
+   "place": "Kyoto, Japan",
+   "loc": [
+    35.0115754,
+    135.7681441
+   ],
+   "timezone": "AoE",
+   "deadlines": [
+    {
+     "deadline": "2027-06-05T11:59:59+00:00",
+     "abstract": "2027-05-29T11:59:59+00:00",
+     "comment": "Summer cycle"
     }
    ]
   },
