@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T02:10:26.827885+00:00",
+ "updated": "2026-12-07T02:21:27.455628+00:00",
  "categories": {
   "AI": "AI / ML / Vision / NLP",
   "RO": "Robotics",
@@ -1496,7 +1496,7 @@
    "sub": "MX",
    "rank": {},
    "link": "https://conferences.computer.org/chase2027/",
-   "date": "Early August, 2027",
+   "date": "August 2-5, 2027",
    "place": "Chapel Hill, NC, USA",
    "loc": [
     35.9131542,
@@ -2357,6 +2357,36 @@
    ]
   },
   {
+   "title": "FAST",
+   "year": 2028,
+   "description": "USENIX Conference on File and Storage Technologies",
+   "sub": "DS",
+   "rank": {
+    "ccf": "A",
+    "core": "A"
+   },
+   "link": "https://www.usenix.org/conference/fast28",
+   "date": "February 28-March 1, 2028",
+   "place": "Seattle, WA, USA",
+   "loc": [
+    47.6038321,
+    -122.330062
+   ],
+   "timezone": "AoE",
+   "deadlines": [
+    {
+     "deadline": "2027-03-17T11:59:59+00:00",
+     "abstract": null,
+     "comment": "Spring deadline; USENIX preliminary CFP"
+    },
+    {
+     "deadline": "2027-09-08T11:59:59+00:00",
+     "abstract": null,
+     "comment": "Fall deadline; USENIX preliminary CFP"
+    }
+   ]
+  },
+  {
    "title": "MoDELS",
    "year": 2027,
    "description": "International Conference on Model Driven Engineering Languages and Systems",
@@ -2554,31 +2584,6 @@
    ]
   },
   {
-   "title": "ECAI",
-   "year": 2027,
-   "description": "European Conference on Artificial Intelligence",
-   "sub": "AI",
-   "rank": {
-    "ccf": "B",
-    "core": "A"
-   },
-   "link": "https://ecai2027.org/",
-   "date": "October 4-7, 2027",
-   "place": "Athens, Greece",
-   "loc": [
-    37.9755648,
-    23.7348324
-   ],
-   "timezone": "AoE",
-   "deadlines": [
-    {
-     "deadline": "2027-04-15T11:59:59+00:00",
-     "abstract": null,
-     "comment": null
-    }
-   ]
-  },
-  {
    "title": "CGI",
    "year": 2027,
    "description": "Computer Graphics International",
@@ -2649,6 +2654,31 @@
      "deadline": "2027-04-29T11:59:59+00:00",
      "abstract": "2027-04-24T11:59:59+00:00",
      "comment": "Main track; author response period: June 15-18, 2027"
+    }
+   ]
+  },
+  {
+   "title": "ECAI",
+   "year": 2027,
+   "description": "European Conference on Artificial Intelligence",
+   "sub": "AI",
+   "rank": {
+    "ccf": "B",
+    "core": "A"
+   },
+   "link": "https://ecai2027.org/",
+   "date": "October 4-7, 2027",
+   "place": "Athens, Greece",
+   "loc": [
+    37.9755648,
+    23.7348324
+   ],
+   "timezone": "AoE",
+   "deadlines": [
+    {
+     "deadline": "2027-05-01T11:59:59+00:00",
+     "abstract": "2027-04-27T11:59:59+00:00",
+     "comment": "Main track; phase 1 notification June 11; author response June 26-30."
     }
    ]
   },
