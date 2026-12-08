@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T02:21:27.455628+00:00",
+ "updated": "2026-12-08T07:01:42.157676+00:00",
  "categories": {
   "AI": "AI / ML / Vision / NLP",
   "RO": "Robotics",
@@ -230,7 +230,7 @@
    "deadlines": [
     {
      "deadline": "2026-12-14T11:59:59+00:00",
-     "abstract": "2026-12-07T11:59:59+00:00",
+     "abstract": null,
      "comment": "Industry Track; rebuttal period: February 15-26, 2027"
     }
    ]
@@ -473,6 +473,36 @@
      "deadline": "2026-12-19T11:59:59+00:00",
      "abstract": "2026-12-12T11:59:59+00:00",
      "comment": null
+    }
+   ]
+  },
+  {
+   "title": "SSTD",
+   "year": 2027,
+   "description": "International Symposium on Spatial and Temporal Data",
+   "sub": "DB",
+   "rank": {
+    "ccf": "C",
+    "core": "B"
+   },
+   "link": "https://sstdconf27.github.io/",
+   "date": "TBD",
+   "place": "Raleigh, North Carolina, USA",
+   "loc": [
+    35.7803977,
+    -78.6390989
+   ],
+   "timezone": "AoE",
+   "deadlines": [
+    {
+     "deadline": "2026-12-20T11:59:59+00:00",
+     "abstract": "2026-12-14T11:59:59+00:00",
+     "comment": "Round 1; Regular research papers; extended from November 29 / December 6, 2026; notification January 2027 (TBD)"
+    },
+    {
+     "deadline": "2027-04-12T11:59:59+00:00",
+     "abstract": "2027-04-05T11:59:59+00:00",
+     "comment": "Round 2; Regular research papers; notification June 2027 (TBD)"
     }
    ]
   },
@@ -1436,6 +1466,31 @@
      "deadline": "2027-01-30T11:59:59+00:00",
      "abstract": "2027-01-23T11:59:59+00:00",
      "comment": "Cycle 2"
+    }
+   ]
+  },
+  {
+   "title": "IWQoS",
+   "year": 2027,
+   "description": "IEEE/ACM International Symposium on Quality of Service",
+   "sub": "NW",
+   "rank": {
+    "ccf": "B",
+    "core": "B"
+   },
+   "link": "https://iwqos2027.ieee-iwqos.org/",
+   "date": "June 7-9, 2027",
+   "place": "Atlanta, Georgia, United States",
+   "loc": [
+    33.7544657,
+    -84.3898151
+   ],
+   "timezone": "UTC-5",
+   "deadlines": [
+    {
+     "deadline": "2027-02-01T05:00:00+00:00",
+     "abstract": "2027-01-25T05:00:00+00:00",
+     "comment": null
     }
    ]
   },
