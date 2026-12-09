@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:01:42.157676+00:00",
+ "updated": "2026-12-09T05:24:25.038471+00:00",
  "categories": {
   "AI": "AI / ML / Vision / NLP",
   "RO": "Robotics",
@@ -14,80 +14,6 @@
   "MX": "Interdisciplinary"
  },
  "conferences": [
-  {
-   "title": "ICS",
-   "year": 2027,
-   "description": "ACM International Conference on Supercomputing",
-   "sub": "DS",
-   "rank": {
-    "ccf": "B",
-    "core": "A"
-   },
-   "link": "https://klab-ai3.github.io/ics2027/",
-   "date": "June 5-8, 2027",
-   "place": "Atlanta, Georgia, USA",
-   "loc": [
-    33.7544657,
-    -84.3898151
-   ],
-   "timezone": "AoE",
-   "deadlines": [
-    {
-     "deadline": "2026-12-08T11:59:59+00:00",
-     "abstract": null,
-     "comment": null
-    }
-   ]
-  },
-  {
-   "title": "CODASPY",
-   "year": 2027,
-   "description": "ACM Conference on Data and Application Security and Privacy",
-   "sub": "SC",
-   "rank": {
-    "ccf": "C"
-   },
-   "link": "https://www.codaspy.org/2027/",
-   "date": "June 14-17, 2027",
-   "place": "Fort Collins, Colorado, USA",
-   "loc": [
-    40.5871782,
-    -105.0770113
-   ],
-   "timezone": "AoE",
-   "deadlines": [
-    {
-     "deadline": "2026-12-08T11:59:59+00:00",
-     "abstract": null,
-     "comment": null
-    }
-   ]
-  },
-  {
-   "title": "OSDI",
-   "year": 2027,
-   "description": "USENIX Symposium on Operating Systems Design and Implementation",
-   "sub": "SE",
-   "rank": {
-    "ccf": "A",
-    "core": "A*"
-   },
-   "link": "https://www.usenix.org/conference/osdi27",
-   "date": "July 7-9, 2027",
-   "place": "Baltimore, MD, USA",
-   "loc": [
-    39.2908816,
-    -76.610759
-   ],
-   "timezone": "UTC",
-   "deadlines": [
-    {
-     "deadline": "2026-12-08T22:59:59+00:00",
-     "abstract": null,
-     "comment": null
-    }
-   ]
-  },
   {
    "title": "CCGRID",
    "year": 2027,
@@ -255,7 +181,7 @@
    "deadlines": [
     {
      "deadline": "2026-12-15T11:59:59+00:00",
-     "abstract": "2026-12-08T11:59:59+00:00",
+     "abstract": null,
      "comment": null
     }
    ]
@@ -796,8 +722,8 @@
     "ccf": "B",
     "core": "B"
    },
-   "link": "https://nossdav.org/",
-   "date": "TBD",
+   "link": "https://nossdav.org/2027/",
+   "date": "April 2, 2027",
    "place": "Ghent, Belgium",
    "loc": [
     51.0538286,
