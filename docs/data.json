@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T05:24:25.038471+00:00",
+ "updated": "2026-12-10T09:16:51.499663+00:00",
  "categories": {
   "AI": "AI / ML / Vision / NLP",
   "RO": "Robotics",
@@ -14,31 +14,6 @@
   "MX": "Interdisciplinary"
  },
  "conferences": [
-  {
-   "title": "CCGRID",
-   "year": 2027,
-   "description": "IEEE International Symposium on Cluster, Cloud and Internet Computing",
-   "sub": "DS",
-   "rank": {
-    "ccf": "C",
-    "core": "B"
-   },
-   "link": "https://hpcclab.org/ccgrid27/",
-   "date": "May 24-27, 2027",
-   "place": "Dallas-Fort Worth, Texas, USA",
-   "loc": [
-    32.8350573,
-    -97.2983175
-   ],
-   "timezone": "AoE",
-   "deadlines": [
-    {
-     "deadline": "2026-12-09T11:59:59+00:00",
-     "abstract": null,
-     "comment": null
-    }
-   ]
-  },
   {
    "title": "PODS",
    "year": 2027,
@@ -250,7 +225,7 @@
    "deadlines": [
     {
      "deadline": "2026-12-16T11:59:59+00:00",
-     "abstract": "2026-12-09T11:59:59+00:00",
+     "abstract": null,
      "comment": "Regular papers; official CFP dates. Clock 23:59:59 and timezone AoE are repository defaults, not published cutoff precision."
     }
    ]
