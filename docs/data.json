@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T09:16:51.499663+00:00",
+ "updated": "2026-12-11T10:49:35.700579+00:00",
  "categories": {
   "AI": "AI / ML / Vision / NLP",
   "RO": "Robotics",
@@ -2533,7 +2533,7 @@
    "timezone": "AoE",
    "deadlines": [
     {
-     "deadline": "2027-04-11T11:59:59+00:00",
+     "deadline": "2027-04-10T11:59:59+00:00",
      "abstract": null,
      "comment": null
     }
