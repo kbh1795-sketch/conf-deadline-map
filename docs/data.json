@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T10:49:35.700579+00:00",
+ "updated": "2026-12-12T10:54:42.355870+00:00",
  "categories": {
   "AI": "AI / ML / Vision / NLP",
   "RO": "Robotics",
@@ -14,31 +14,6 @@
   "MX": "Interdisciplinary"
  },
  "conferences": [
-  {
-   "title": "PODS",
-   "year": 2027,
-   "description": "ACM Symposium on Principles of Database Systems",
-   "sub": "DB",
-   "rank": {
-    "ccf": "B",
-    "core": "A*"
-   },
-   "link": "https://2027.sigmod.org/",
-   "date": "June 13-18, 2027",
-   "place": "Huntington Beach, California, USA",
-   "loc": [
-    33.6783336,
-    -118.000016
-   ],
-   "timezone": "AoE",
-   "deadlines": [
-    {
-     "deadline": "2026-12-11T11:59:59+00:00",
-     "abstract": null,
-     "comment": "Second Submission Cycle"
-    }
-   ]
-  },
   {
    "title": "AAMAS",
    "year": 2027,
@@ -347,7 +322,7 @@
    "deadlines": [
     {
      "deadline": "2026-12-18T11:59:59+00:00",
-     "abstract": "2026-12-11T11:59:59+00:00",
+     "abstract": null,
      "comment": "Research track; rebuttal period January 26-29, 2027"
     }
    ]
