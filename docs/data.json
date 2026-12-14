@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T09:00:31.217668+00:00",
+ "updated": "2026-12-14T09:25:28.037967+00:00",
  "categories": {
   "AI": "AI / ML / Vision / NLP",
   "RO": "Robotics",
@@ -14,28 +14,6 @@
   "MX": "Interdisciplinary"
  },
  "conferences": [
-  {
-   "title": "CPAL",
-   "year": 2027,
-   "description": "The Conference on Parsimony and Learning",
-   "sub": "AI",
-   "rank": {},
-   "link": "https://cpal.cc/",
-   "date": "March 23-26, 2027",
-   "place": "Tokyo, Japan",
-   "loc": [
-    35.6768601,
-    139.7638947
-   ],
-   "timezone": "AoE",
-   "deadlines": [
-    {
-     "deadline": "2026-12-13T11:59:59+00:00",
-     "abstract": null,
-     "comment": null
-    }
-   ]
-  },
   {
    "title": "ISCA",
    "year": 2027,
@@ -127,31 +105,6 @@
      "deadline": "2026-12-16T11:59:59+00:00",
      "abstract": null,
      "comment": "Round 2"
-    }
-   ]
-  },
-  {
-   "title": "ETS",
-   "year": 2027,
-   "description": "IEEE European Test Symposium",
-   "sub": "DS",
-   "rank": {
-    "ccf": "C",
-    "core": "B"
-   },
-   "link": "https://www.ets2027.co.uk/",
-   "date": "May 24-28, 2027",
-   "place": "London, UK",
-   "loc": [
-    51.5074456,
-    -0.1277653
-   ],
-   "timezone": "AoE",
-   "deadlines": [
-    {
-     "deadline": "2026-12-16T11:59:59+00:00",
-     "abstract": null,
-     "comment": "Regular papers; official CFP dates. Clock 23:59:59 and timezone AoE are repository defaults, not published cutoff precision."
     }
    ]
   },
@@ -354,6 +307,31 @@
      "deadline": "2026-12-21T23:59:59+00:00",
      "abstract": "2026-12-14T23:59:59+00:00",
      "comment": null
+    }
+   ]
+  },
+  {
+   "title": "ETS",
+   "year": 2027,
+   "description": "IEEE European Test Symposium",
+   "sub": "DS",
+   "rank": {
+    "ccf": "C",
+    "core": "B"
+   },
+   "link": "https://www.ets2027.co.uk/",
+   "date": "May 24-28, 2027",
+   "place": "London, UK",
+   "loc": [
+    51.5074456,
+    -0.1277653
+   ],
+   "timezone": "AoE",
+   "deadlines": [
+    {
+     "deadline": "2026-12-23T11:59:59+00:00",
+     "abstract": "2026-12-16T11:59:59+00:00",
+     "comment": "Regular papers; official CFP dates. Clock 23:59:59 and timezone AoE are repository defaults, not published cutoff precision."
     }
    ]
   },
@@ -2214,6 +2192,31 @@
    ]
   },
   {
+   "title": "ECML-PKDD",
+   "year": 2027,
+   "description": "European Conference on Machine Learning and 25th Principles and Practice of Knowledge Discovery in Databases",
+   "sub": "DB",
+   "rank": {
+    "ccf": "B",
+    "core": "A"
+   },
+   "link": "https://ecmlpkdd.org/2027/",
+   "date": "August 30 - September 3, 2027",
+   "place": "Eindhoven, The Netherlands",
+   "loc": [
+    51.4392648,
+    5.478633
+   ],
+   "timezone": "AoE",
+   "deadlines": [
+    {
+     "deadline": "2027-03-13T11:59:59+00:00",
+     "abstract": "2027-03-06T11:59:59+00:00",
+     "comment": "Research track"
+    }
+   ]
+  },
+  {
    "title": "ICIC",
    "year": 2027,
    "description": "International Conference on Intelligent Computing",
@@ -2234,6 +2237,31 @@
      "deadline": "2027-03-16T11:59:59+00:00",
      "abstract": null,
      "comment": "Regular papers; rebuttal notification April 15, 2027"
+    }
+   ]
+  },
+  {
+   "title": "ICANN",
+   "year": 2027,
+   "description": "International Conference on Artificial Neural Networks",
+   "sub": "AI",
+   "rank": {
+    "ccf": "C",
+    "core": "C"
+   },
+   "link": "https://e-nns.org/icann2027/",
+   "date": "August 24-27, 2027",
+   "place": "Linköping, Sweden",
+   "loc": [
+    58.4098135,
+    15.6245252
+   ],
+   "timezone": "AoE",
+   "deadlines": [
+    {
+     "deadline": "2027-03-17T11:59:59+00:00",
+     "abstract": null,
+     "comment": null
     }
    ]
   },
@@ -2461,6 +2489,31 @@
      "deadline": "2027-04-08T11:59:59+00:00",
      "abstract": null,
      "comment": "Submission Deadline Round 2"
+    }
+   ]
+  },
+  {
+   "title": "RecSys",
+   "year": 2027,
+   "description": "ACM Conference on Recommender Systems",
+   "sub": "DB",
+   "rank": {
+    "ccf": "B",
+    "core": "A"
+   },
+   "link": "https://recsys.acm.org/recsys27/",
+   "date": "August 23-27, 2027",
+   "place": "Honolulu, O‘ahu, Hawaii, USA",
+   "loc": [
+    21.3392955,
+    -158.125741
+   ],
+   "timezone": "AoE",
+   "deadlines": [
+    {
+     "deadline": "2027-04-09T11:59:59+00:00",
+     "abstract": "2027-04-02T11:59:59+00:00",
+     "comment": null
     }
    ]
   },
