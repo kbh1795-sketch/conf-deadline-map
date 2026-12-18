@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:44:02.209409+00:00",
+ "updated": "2026-12-18T00:19:08.012339+00:00",
  "categories": {
   "AI": "AI / ML / Vision / NLP",
   "RO": "Robotics",
@@ -655,6 +655,46 @@
      "deadline": "2027-04-16T11:59:59+00:00",
      "abstract": null,
      "comment": "Schedule for TCHES Volume 2027/4"
+    }
+   ]
+  },
+  {
+   "title": "SIGMOD",
+   "year": 2028,
+   "description": "ACM Conference on Management of Data",
+   "sub": "DB",
+   "rank": {
+    "ccf": "A",
+    "core": "A*"
+   },
+   "link": "https://2028.sigmod.org/",
+   "date": "June 17-23, 2028",
+   "place": "Seoul, South Korea",
+   "loc": [
+    37.5666791,
+    126.9782914
+   ],
+   "timezone": "AoE",
+   "deadlines": [
+    {
+     "deadline": "2027-01-18T11:59:59+00:00",
+     "abstract": "2027-01-11T11:59:59+00:00",
+     "comment": "round 1"
+    },
+    {
+     "deadline": "2027-04-18T11:59:59+00:00",
+     "abstract": "2027-04-11T11:59:59+00:00",
+     "comment": "round 2"
+    },
+    {
+     "deadline": "2027-07-18T11:59:59+00:00",
+     "abstract": "2027-07-11T11:59:59+00:00",
+     "comment": "round 3"
+    },
+    {
+     "deadline": "2027-10-18T11:59:59+00:00",
+     "abstract": "2027-10-11T11:59:59+00:00",
+     "comment": "round 4"
     }
    ]
   },
