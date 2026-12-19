@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:11:35.565669+00:00",
+ "updated": "2026-12-19T23:47:13.803047+00:00",
  "categories": {
   "AI": "AI / ML / Vision / NLP",
   "RO": "Robotics",
@@ -14,31 +14,6 @@
   "MX": "Interdisciplinary"
  },
  "conferences": [
-  {
-   "title": "ISPASS",
-   "year": 2027,
-   "description": "International Symposium on Performance Analysis of Systems and Software",
-   "sub": "SE",
-   "rank": {
-    "ccf": "C",
-    "core": "B"
-   },
-   "link": "https://ispass.org/2027/",
-   "date": "May 9-11, 2027",
-   "place": "New York City, USA",
-   "loc": [
-    40.7127281,
-    -74.0060152
-   ],
-   "timezone": "AoE",
-   "deadlines": [
-    {
-     "deadline": "2026-12-19T11:59:59+00:00",
-     "abstract": null,
-     "comment": null
-    }
-   ]
-  },
   {
    "title": "SSTD",
    "year": 2027,
@@ -104,7 +79,7 @@
     "core": "B"
    },
    "link": "https://www.ets2027.co.uk/",
-   "date": "May 24-28, 2027",
+   "date": "May 24-27, 2027",
    "place": "London, UK",
    "loc": [
     51.5074456,
