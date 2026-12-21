@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:47:13.803047+00:00",
+ "updated": "2026-12-21T00:17:05.920704+00:00",
  "categories": {
   "AI": "AI / ML / Vision / NLP",
   "RO": "Robotics",
@@ -14,36 +14,6 @@
   "MX": "Interdisciplinary"
  },
  "conferences": [
-  {
-   "title": "SSTD",
-   "year": 2027,
-   "description": "International Symposium on Spatial and Temporal Data",
-   "sub": "DB",
-   "rank": {
-    "ccf": "C",
-    "core": "B"
-   },
-   "link": "https://sstdconf27.github.io/",
-   "date": "August 9-11, 2027",
-   "place": "Raleigh, North Carolina, USA",
-   "loc": [
-    35.7803977,
-    -78.6390989
-   ],
-   "timezone": "AoE",
-   "deadlines": [
-    {
-     "deadline": "2026-12-20T11:59:59+00:00",
-     "abstract": null,
-     "comment": "Round 1; Regular research papers; extended from November 29 / December 6, 2026; notification January 2027 (TBD)"
-    },
-    {
-     "deadline": "2027-04-12T11:59:59+00:00",
-     "abstract": "2027-04-05T11:59:59+00:00",
-     "comment": "Round 2; Regular research papers; notification June 2027 (TBD)"
-    }
-   ]
-  },
   {
    "title": "GMP",
    "year": 2027,
@@ -2090,6 +2060,31 @@
    ]
   },
   {
+   "title": "ASE",
+   "year": 2027,
+   "description": "International Conference on Automated Software Engineering",
+   "sub": "SE",
+   "rank": {
+    "ccf": "A",
+    "core": "A*"
+   },
+   "link": "https://conf.researchr.org/home/ase-2027",
+   "date": "October 24-28, 2027",
+   "place": "El Paso, Texas, USA",
+   "loc": [
+    31.7601001,
+    -106.4870476
+   ],
+   "timezone": "AoE",
+   "deadlines": [
+    {
+     "deadline": "2027-03-11T11:59:59+00:00",
+     "abstract": "2027-03-05T11:59:59+00:00",
+     "comment": "Early rejection May 19. Initial notification June 10. Major revision due July 8 with final notification July 27."
+    }
+   ]
+  },
+  {
    "title": "ECML-PKDD",
    "year": 2027,
    "description": "European Conference on Machine Learning and 25th Principles and Practice of Knowledge Discovery in Databases",
@@ -2437,6 +2432,31 @@
      "deadline": "2027-04-10T11:59:59+00:00",
      "abstract": null,
      "comment": null
+    }
+   ]
+  },
+  {
+   "title": "SSTD",
+   "year": 2027,
+   "description": "International Symposium on Spatial and Temporal Data",
+   "sub": "DB",
+   "rank": {
+    "ccf": "C",
+    "core": "B"
+   },
+   "link": "https://sstdconf27.github.io/",
+   "date": "August 9-11, 2027",
+   "place": "Raleigh, North Carolina, USA",
+   "loc": [
+    35.7803977,
+    -78.6390989
+   ],
+   "timezone": "AoE",
+   "deadlines": [
+    {
+     "deadline": "2027-04-12T11:59:59+00:00",
+     "abstract": "2027-04-05T11:59:59+00:00",
+     "comment": "Round 2; Regular research papers; notification June 2027 (TBD)"
     }
    ]
   },
