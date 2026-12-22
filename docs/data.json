@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T00:17:05.920704+00:00",
+ "updated": "2026-12-22T02:36:01.652499+00:00",
  "categories": {
   "AI": "AI / ML / Vision / NLP",
   "RO": "Robotics",
@@ -14,31 +14,6 @@
   "MX": "Interdisciplinary"
  },
  "conferences": [
-  {
-   "title": "GMP",
-   "year": 2027,
-   "description": "International Conference on Geometric Modeling and Processing",
-   "sub": "CG",
-   "rank": {
-    "ccf": "C",
-    "core": "C"
-   },
-   "link": "https://gmp-conference-2027.github.io/gmp2027/",
-   "date": "June 21-25, 2027",
-   "place": "Singapore",
-   "loc": [
-    1.357107,
-    103.8194992
-   ],
-   "timezone": "UTC",
-   "deadlines": [
-    {
-     "deadline": "2026-12-21T23:59:59+00:00",
-     "abstract": null,
-     "comment": null
-    }
-   ]
-  },
   {
    "title": "ETS",
    "year": 2027,
@@ -1727,6 +1702,31 @@
      "deadline": "2027-02-26T07:59:59+00:00",
      "abstract": "2027-02-12T07:59:59+00:00",
      "comment": null
+    }
+   ]
+  },
+  {
+   "title": "SOUPS",
+   "year": 2027,
+   "description": "Symposium On Usable Privacy and Security",
+   "sub": "SC",
+   "rank": {
+    "ccf": "C",
+    "core": "B"
+   },
+   "link": "https://www.usenix.org/conference/soups2027",
+   "date": "August 8-10, 2027",
+   "place": "Denver, Colorado, USA",
+   "loc": [
+    39.7392364,
+    -104.984862
+   ],
+   "timezone": "AoE",
+   "deadlines": [
+    {
+     "deadline": "2027-02-26T11:59:59+00:00",
+     "abstract": "2027-02-19T11:59:59+00:00",
+     "comment": "Mandatory paper registration requires title and abstract, not a PDF."
     }
    ]
   },
