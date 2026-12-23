@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T02:36:01.652499+00:00",
+ "updated": "2026-12-23T01:09:14.143952+00:00",
  "categories": {
   "AI": "AI / ML / Vision / NLP",
   "RO": "Robotics",
@@ -447,6 +447,28 @@
    ]
   },
   {
+   "title": "IntelliSys",
+   "year": 2027,
+   "description": "Intelligent Systems Conference",
+   "sub": "AI",
+   "rank": {},
+   "link": "https://saiconference.com/IntelliSys",
+   "date": "September 2-3, 2027",
+   "place": "Amsterdam, Netherlands",
+   "loc": [
+    52.3730796,
+    4.8924534
+   ],
+   "timezone": "AoE",
+   "deadlines": [
+    {
+     "deadline": "2027-01-16T11:59:59+00:00",
+     "abstract": null,
+     "comment": "Round 2"
+    }
+   ]
+  },
+  {
    "title": "ICWSM",
    "year": 2027,
    "description": "The International AAAI Conference on Web and Social Media",
@@ -483,6 +505,33 @@
    "loc": [
     43.7009358,
     7.2683912
+   ],
+   "timezone": "AoE",
+   "deadlines": [
+    {
+     "deadline": "2027-01-16T11:59:59+00:00",
+     "abstract": null,
+     "comment": "Round 1"
+    },
+    {
+     "deadline": "2027-02-02T11:59:59+00:00",
+     "abstract": null,
+     "comment": "Round 2"
+    }
+   ]
+  },
+  {
+   "title": "SAI",
+   "year": 2027,
+   "description": "Computing Conference (SAI)",
+   "sub": "MX",
+   "rank": {},
+   "link": "https://saiconference.com/Computing",
+   "date": "July 8-9, 2027",
+   "place": "London, United Kingdom",
+   "loc": [
+    51.5074456,
+    -0.1277653
    ],
    "timezone": "AoE",
    "deadlines": [
