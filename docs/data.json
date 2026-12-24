@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T01:09:14.143952+00:00",
+ "updated": "2026-12-24T01:15:08.378145+00:00",
  "categories": {
   "AI": "AI / ML / Vision / NLP",
   "RO": "Robotics",
@@ -14,56 +14,6 @@
   "MX": "Interdisciplinary"
  },
  "conferences": [
-  {
-   "title": "ETS",
-   "year": 2027,
-   "description": "IEEE European Test Symposium",
-   "sub": "DS",
-   "rank": {
-    "ccf": "C",
-    "core": "B"
-   },
-   "link": "https://www.ets2027.co.uk/",
-   "date": "May 24-27, 2027",
-   "place": "London, UK",
-   "loc": [
-    51.5074456,
-    -0.1277653
-   ],
-   "timezone": "AoE",
-   "deadlines": [
-    {
-     "deadline": "2026-12-23T11:59:59+00:00",
-     "abstract": null,
-     "comment": "Regular papers; official CFP dates. Clock 23:59:59 and timezone AoE are repository defaults, not published cutoff precision."
-    }
-   ]
-  },
-  {
-   "title": "SECON",
-   "year": 2027,
-   "description": "IEEE International Conference on Sensing, Communication, and Networking",
-   "sub": "NW",
-   "rank": {
-    "ccf": "B",
-    "core": "B"
-   },
-   "link": "https://secon2027.ieee-secon.org/",
-   "date": "May 5-7, 2027",
-   "place": "Lisbon, Portugal",
-   "loc": [
-    38.7077507,
-    -9.1365919
-   ],
-   "timezone": "AoE",
-   "deadlines": [
-    {
-     "deadline": "2026-12-23T11:59:59+00:00",
-     "abstract": null,
-     "comment": null
-    }
-   ]
-  },
   {
    "title": "COLING",
    "year": 2027,
@@ -111,31 +61,6 @@
      "deadline": "2026-12-24T11:59:59+00:00",
      "abstract": null,
      "comment": "NAACL commitment after ARR meta-reviews; reviewed papers only"
-    }
-   ]
-  },
-  {
-   "title": "ICME",
-   "year": 2027,
-   "description": "The IEEE International Conference on Multimedia & Expo",
-   "sub": "CG",
-   "rank": {
-    "ccf": "B",
-    "core": "A"
-   },
-   "link": "https://2027.ieeeicme.org/",
-   "date": "July 13-17, 2027",
-   "place": "Xiamen, China",
-   "loc": [
-    24.4801069,
-    118.0853479
-   ],
-   "timezone": "AoE",
-   "deadlines": [
-    {
-     "deadline": "2026-12-31T11:59:59+00:00",
-     "abstract": null,
-     "comment": null
     }
    ]
   },
@@ -226,6 +151,31 @@
      "deadline": "2027-04-21T11:59:59+00:00",
      "abstract": null,
      "comment": "Spring"
+    }
+   ]
+  },
+  {
+   "title": "ICME",
+   "year": 2027,
+   "description": "The IEEE International Conference on Multimedia & Expo",
+   "sub": "CG",
+   "rank": {
+    "ccf": "B",
+    "core": "A"
+   },
+   "link": "https://2027.ieeeicme.org/",
+   "date": "July 13-17, 2027",
+   "place": "Xiamen, China",
+   "loc": [
+    24.4801069,
+    118.0853479
+   ],
+   "timezone": "AoE",
+   "deadlines": [
+    {
+     "deadline": "2027-01-11T11:59:59+00:00",
+     "abstract": null,
+     "comment": null
     }
    ]
   },
@@ -2130,6 +2080,31 @@
      "deadline": "2027-03-11T11:59:59+00:00",
      "abstract": "2027-03-05T11:59:59+00:00",
      "comment": "Early rejection May 19. Initial notification June 10. Major revision due July 8 with final notification July 27."
+    }
+   ]
+  },
+  {
+   "title": "ICCV",
+   "year": 2027,
+   "description": "IEEE International Conference on Computer Vision",
+   "sub": "AI",
+   "rank": {
+    "ccf": "A",
+    "core": "A*"
+   },
+   "link": "https://iccv.thecvf.com/Conferences/2027",
+   "date": "October 5-7, 2027",
+   "place": "Hong Kong, China",
+   "loc": [
+    22.2818333,
+    114.1582831
+   ],
+   "timezone": "AoE",
+   "deadlines": [
+    {
+     "deadline": "2027-03-12T11:59:59+00:00",
+     "abstract": "2027-03-05T11:59:59+00:00",
+     "comment": null
     }
    ]
   },
