@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T01:15:08.378145+00:00",
+ "updated": "2026-12-25T01:09:51.838502+00:00",
  "categories": {
   "AI": "AI / ML / Vision / NLP",
   "RO": "Robotics",
@@ -14,56 +14,6 @@
   "MX": "Interdisciplinary"
  },
  "conferences": [
-  {
-   "title": "COLING",
-   "year": 2027,
-   "description": "International Conference on Computational Linguistics",
-   "sub": "AI",
-   "rank": {
-    "ccf": "B",
-    "core": "B"
-   },
-   "link": "https://2027.coling-iccl.org/",
-   "date": "May 9-14 (in-person) and 6-7 (virtual), 2027",
-   "place": "Macau SAR, China / Online",
-   "loc": [
-    22.3216846,
-    113.9523102
-   ],
-   "timezone": "UTC-12",
-   "deadlines": [
-    {
-     "deadline": "2026-12-24T11:59:59+00:00",
-     "abstract": null,
-     "comment": "Commitment deadline for long research papers reviewed by ARR"
-    }
-   ]
-  },
-  {
-   "title": "NAACL",
-   "year": 2027,
-   "description": "The Annual Conference of the North American Chapter of the Association for Computational Linguistics",
-   "sub": "AI",
-   "rank": {
-    "ccf": "B",
-    "core": "A"
-   },
-   "link": "https://2027.naacl.org/",
-   "date": "June 1-5, 2027",
-   "place": "San Francisco, California, USA",
-   "loc": [
-    37.7879363,
-    -122.4075201
-   ],
-   "timezone": "UTC-12",
-   "deadlines": [
-    {
-     "deadline": "2026-12-24T11:59:59+00:00",
-     "abstract": null,
-     "comment": "NAACL commitment after ARR meta-reviews; reviewed papers only"
-    }
-   ]
-  },
   {
    "title": "VLDB",
    "year": 2027,
@@ -2604,6 +2554,28 @@
      "deadline": "2027-05-16T07:59:59+00:00",
      "abstract": null,
      "comment": "Main Conference Papers DDL."
+    }
+   ]
+  },
+  {
+   "title": "CLEF",
+   "year": 2027,
+   "description": "Conference and Labs of the Evaluation Forum",
+   "sub": "DB",
+   "rank": {},
+   "link": "https://clef2027.clef-initiative.eu/",
+   "date": "September 7-10, 2027",
+   "place": "Bucharest, Romania",
+   "loc": [
+    44.4361414,
+    26.102684
+   ],
+   "timezone": "AoE",
+   "deadlines": [
+    {
+     "deadline": "2027-05-19T11:59:59+00:00",
+     "abstract": null,
+     "comment": null
     }
    ]
   },
