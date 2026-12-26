@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T01:09:51.838502+00:00",
+ "updated": "2026-12-26T00:59:24.087820+00:00",
  "categories": {
   "AI": "AI / ML / Vision / NLP",
   "RO": "Robotics",
@@ -864,6 +864,31 @@
      "deadline": "2027-01-26T11:59:59+00:00",
      "abstract": null,
      "comment": null
+    }
+   ]
+  },
+  {
+   "title": "SIGKDD",
+   "year": 2027,
+   "description": "ACM Knowledge Discovery and Data Mining",
+   "sub": "DB",
+   "rank": {
+    "ccf": "A",
+    "core": "A*"
+   },
+   "link": "https://kdd2027.kdd.org/",
+   "date": "August 1-5, 2027",
+   "place": "San Jose, California, USA",
+   "loc": [
+    37.3361663,
+    -121.890591
+   ],
+   "timezone": "AoE",
+   "deadlines": [
+    {
+     "deadline": "2027-01-26T11:59:59+00:00",
+     "abstract": "2027-01-19T11:59:59+00:00",
+     "comment": "2nd round of 2 total rounds"
     }
    ]
   },
